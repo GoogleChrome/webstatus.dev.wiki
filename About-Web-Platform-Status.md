@@ -1,4 +1,4 @@
-The [Web Platform Status](https://webstatus.dev/) web site was created to query and track baseline features supported across all the major web browsers.
+The [Web Platform Status](https://webstatus.dev/) web site was created for web developers to query and track baseline features supported across all the major web browsers.
 
 [User Documentation for the web site](https://github.com/GoogleChrome/webstatus.dev/wiki) is in this wiki.
 
