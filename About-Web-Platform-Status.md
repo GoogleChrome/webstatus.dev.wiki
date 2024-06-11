@@ -1,4 +1,4 @@
-The [Web Platform Status](https://webstatus.dev/) web site was initially created by Google, and the project is now open source.  The purpose of the dashboard is for web developers to query and track baseline features supported across all the major web browsers.
+The [Web Platform Status](https://webstatus.dev/) web site was initially created by Google, and the project is now open source.  The purpose of the dashboard is for web developers to be able to query and track baseline features supported across all the major web browsers.
 
 [User Documentation for the web site](https://github.com/GoogleChrome/webstatus.dev/wiki) is in this wiki.
 
